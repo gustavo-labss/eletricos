@@ -131,9 +131,9 @@ A única coisa que você perde é o registro dos leads.
 
 - [ ] Conferir telefone e horários em `shared/src/business.js`
 - [ ] Ajustar a lista de bairros atendidos
-- [ ] Trocar `siteUrl` pelo domínio real (usado em canonical, sitemap e JSON-LD)
-- [ ] Atualizar `web/public/sitemap.xml` e `web/public/robots.txt` com o domínio
-- [ ] Colocar `og-cover.jpg` (1200×630) em `web/public/img/` — é a miniatura no WhatsApp
+- [x] Trocar `siteUrl` pelo domínio real (usado em canonical, sitemap e JSON-LD)
+- [x] Atualizar `web/public/sitemap.xml` e `web/public/robots.txt` com o domínio
+- [x] Colocar `og-cover.jpg` (1200×630) em `web/public/img/` — é a miniatura no WhatsApp
 - [ ] Confirmar se a garantia de 90 dias e o diagnóstico gratuito batem com o combinado
 - [ ] Criar o Perfil da Empresa no Google com o mesmo nome, telefone e endereço do site
 
